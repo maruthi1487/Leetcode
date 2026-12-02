@@ -13,10 +13,12 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/maruthi1487/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/maruthi1487/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/maruthi1487/Leetcode/tree/master/0136-single-number) |
+| [0217-contains-duplicate](https://github.com/maruthi1487/Leetcode/tree/master/0217-contains-duplicate) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/maruthi1487/Leetcode/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/maruthi1487/Leetcode/tree/master/0217-contains-duplicate) |
 ## String
 |  |
 | ------- |
@@ -59,4 +61,8 @@
 |  |
 | ------- |
 | [0136-single-number](https://github.com/maruthi1487/Leetcode/tree/master/0136-single-number) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/maruthi1487/Leetcode/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
