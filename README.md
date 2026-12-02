@@ -14,19 +14,23 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/maruthi1487/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/maruthi1487/Leetcode/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/maruthi1487/Leetcode/tree/master/0217-contains-duplicate) |
+| [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/maruthi1487/Leetcode/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/maruthi1487/Leetcode/tree/master/0217-contains-duplicate) |
+| [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
 ## String
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/maruthi1487/Leetcode/tree/master/0014-longest-common-prefix) |
+| [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
 ## Trie
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/maruthi1487/Leetcode/tree/master/0014-longest-common-prefix) |
+| [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -65,4 +69,8 @@
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/maruthi1487/Leetcode/tree/master/0217-contains-duplicate) |
+## Hash Function
+|  |
+| ------- |
+| [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
 <!---LeetCode Topics End-->
