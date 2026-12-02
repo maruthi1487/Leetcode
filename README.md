@@ -14,12 +14,14 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/maruthi1487/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/maruthi1487/Leetcode/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/maruthi1487/Leetcode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/maruthi1487/Leetcode/tree/master/0268-missing-number) |
 | [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/maruthi1487/Leetcode/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/maruthi1487/Leetcode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/maruthi1487/Leetcode/tree/master/0268-missing-number) |
 | [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
 ## String
 |  |
@@ -41,6 +43,7 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/maruthi1487/Leetcode/tree/master/0035-search-insert-position) |
+| [0268-missing-number](https://github.com/maruthi1487/Leetcode/tree/master/0268-missing-number) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -65,12 +68,18 @@
 |  |
 | ------- |
 | [0136-single-number](https://github.com/maruthi1487/Leetcode/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/maruthi1487/Leetcode/tree/master/0268-missing-number) |
 ## Sorting
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/maruthi1487/Leetcode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/maruthi1487/Leetcode/tree/master/0268-missing-number) |
 ## Hash Function
 |  |
 | ------- |
 | [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
+## Math
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/maruthi1487/Leetcode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
