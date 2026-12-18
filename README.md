@@ -66,6 +66,7 @@
 | [0022-generate-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/maruthi1487/Leetcode/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/maruthi1487/Leetcode/tree/master/0067-add-binary) |
+| [0072-edit-distance](https://github.com/maruthi1487/Leetcode/tree/master/0072-edit-distance) |
 | [0179-largest-number](https://github.com/maruthi1487/Leetcode/tree/master/0179-largest-number) |
 | [0318-maximum-product-of-word-lengths](https://github.com/maruthi1487/Leetcode/tree/master/0318-maximum-product-of-word-lengths) |
 | [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
@@ -117,6 +118,7 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/maruthi1487/Leetcode/tree/master/0053-maximum-subarray) |
+| [0072-edit-distance](https://github.com/maruthi1487/Leetcode/tree/master/0072-edit-distance) |
 | [0118-pascals-triangle](https://github.com/maruthi1487/Leetcode/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/maruthi1487/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Bit Manipulation
