@@ -87,6 +87,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/maruthi1487/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0388-longest-absolute-file-path](https://github.com/maruthi1487/Leetcode/tree/master/0388-longest-absolute-file-path) |
 | [0394-decode-string](https://github.com/maruthi1487/Leetcode/tree/master/0394-decode-string) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/maruthi1487/Leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/maruthi1487/Leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1598-crawler-log-folder](https://github.com/maruthi1487/Leetcode/tree/master/1598-crawler-log-folder) |
 ## Trie
@@ -154,6 +155,7 @@
 | [0137-single-number-ii](https://github.com/maruthi1487/Leetcode/tree/master/0137-single-number-ii) |
 | [0268-missing-number](https://github.com/maruthi1487/Leetcode/tree/master/0268-missing-number) |
 | [0318-maximum-product-of-word-lengths](https://github.com/maruthi1487/Leetcode/tree/master/0318-maximum-product-of-word-lengths) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/maruthi1487/Leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Sorting
 |  |
 | ------- |
@@ -183,6 +185,7 @@
 | [0171-excel-sheet-column-number](https://github.com/maruthi1487/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0241-different-ways-to-add-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0268-missing-number](https://github.com/maruthi1487/Leetcode/tree/master/0268-missing-number) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/maruthi1487/Leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Quicksort
 |  |
 | ------- |
