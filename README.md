@@ -35,6 +35,7 @@
 | [0283-move-zeroes](https://github.com/maruthi1487/Leetcode/tree/master/0283-move-zeroes) |
 | [0318-maximum-product-of-word-lengths](https://github.com/maruthi1487/Leetcode/tree/master/0318-maximum-product-of-word-lengths) |
 | [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
+| [0496-next-greater-element-i](https://github.com/maruthi1487/Leetcode/tree/master/0496-next-greater-element-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -42,6 +43,7 @@
 | [0217-contains-duplicate](https://github.com/maruthi1487/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/maruthi1487/Leetcode/tree/master/0268-missing-number) |
 | [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
+| [0496-next-greater-element-i](https://github.com/maruthi1487/Leetcode/tree/master/0496-next-greater-element-i) |
 ## String
 |  |
 | ------- |
@@ -153,4 +155,12 @@
 |  |
 | ------- |
 | [0179-largest-number](https://github.com/maruthi1487/Leetcode/tree/master/0179-largest-number) |
+## Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/maruthi1487/Leetcode/tree/master/0496-next-greater-element-i) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/maruthi1487/Leetcode/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
