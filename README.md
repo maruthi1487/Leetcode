@@ -29,6 +29,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/maruthi1487/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/maruthi1487/Leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/maruthi1487/Leetcode/tree/master/0137-single-number-ii) |
+| [0179-largest-number](https://github.com/maruthi1487/Leetcode/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/maruthi1487/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/maruthi1487/Leetcode/tree/master/0268-missing-number) |
 | [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
@@ -43,6 +44,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/maruthi1487/Leetcode/tree/master/0014-longest-common-prefix) |
+| [0179-largest-number](https://github.com/maruthi1487/Leetcode/tree/master/0179-largest-number) |
 | [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
 ## Trie
 |  |
@@ -104,6 +106,7 @@
 | [0047-permutations-ii](https://github.com/maruthi1487/Leetcode/tree/master/0047-permutations-ii) |
 | [0075-sort-colors](https://github.com/maruthi1487/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/maruthi1487/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0179-largest-number](https://github.com/maruthi1487/Leetcode/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/maruthi1487/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/maruthi1487/Leetcode/tree/master/0268-missing-number) |
 ## Hash Function
@@ -141,4 +144,8 @@
 | ------- |
 | [0054-spiral-matrix](https://github.com/maruthi1487/Leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/maruthi1487/Leetcode/tree/master/0059-spiral-matrix-ii) |
+## Greedy
+|  |
+| ------- |
+| [0179-largest-number](https://github.com/maruthi1487/Leetcode/tree/master/0179-largest-number) |
 <!---LeetCode Topics End-->
