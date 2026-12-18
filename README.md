@@ -11,6 +11,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/maruthi1487/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/maruthi1487/Leetcode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/maruthi1487/Leetcode/tree/master/0031-next-permutation) |
+| [0033-search-in-rotated-sorted-array](https://github.com/maruthi1487/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/maruthi1487/Leetcode/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/maruthi1487/Leetcode/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/maruthi1487/Leetcode/tree/master/0066-plus-one) |
@@ -54,6 +55,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/maruthi1487/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0033-search-in-rotated-sorted-array](https://github.com/maruthi1487/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/maruthi1487/Leetcode/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/maruthi1487/Leetcode/tree/master/0268-missing-number) |
 ## Divide and Conquer
