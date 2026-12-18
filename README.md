@@ -15,6 +15,7 @@
 | [0035-search-insert-position](https://github.com/maruthi1487/Leetcode/tree/master/0035-search-insert-position) |
 | [0046-permutations](https://github.com/maruthi1487/Leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/maruthi1487/Leetcode/tree/master/0047-permutations-ii) |
+| [0048-rotate-image](https://github.com/maruthi1487/Leetcode/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/maruthi1487/Leetcode/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/maruthi1487/Leetcode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/maruthi1487/Leetcode/tree/master/0075-sort-colors) |
@@ -106,6 +107,7 @@
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/maruthi1487/Leetcode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/maruthi1487/Leetcode/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/maruthi1487/Leetcode/tree/master/0268-missing-number) |
 ## Quicksort
@@ -121,4 +123,8 @@
 | ------- |
 | [0046-permutations](https://github.com/maruthi1487/Leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/maruthi1487/Leetcode/tree/master/0047-permutations-ii) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/maruthi1487/Leetcode/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
