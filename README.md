@@ -32,6 +32,7 @@
 | [0179-largest-number](https://github.com/maruthi1487/Leetcode/tree/master/0179-largest-number) |
 | [0217-contains-duplicate](https://github.com/maruthi1487/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/maruthi1487/Leetcode/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/maruthi1487/Leetcode/tree/master/0283-move-zeroes) |
 | [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
 ## Hash Table
 |  |
@@ -61,6 +62,7 @@
 | [0075-sort-colors](https://github.com/maruthi1487/Leetcode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/maruthi1487/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/maruthi1487/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0283-move-zeroes](https://github.com/maruthi1487/Leetcode/tree/master/0283-move-zeroes) |
 ## Binary Search
 |  |
 | ------- |
