@@ -77,6 +77,7 @@
 | [0205-isomorphic-strings](https://github.com/maruthi1487/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0241-different-ways-to-add-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0242-valid-anagram](https://github.com/maruthi1487/Leetcode/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/maruthi1487/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0318-maximum-product-of-word-lengths](https://github.com/maruthi1487/Leetcode/tree/master/0318-maximum-product-of-word-lengths) |
 | [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/maruthi1487/Leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
@@ -116,6 +117,7 @@
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/maruthi1487/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0257-binary-tree-paths](https://github.com/maruthi1487/Leetcode/tree/master/0257-binary-tree-paths) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -124,6 +126,7 @@
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/maruthi1487/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0257-binary-tree-paths](https://github.com/maruthi1487/Leetcode/tree/master/0257-binary-tree-paths) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -186,6 +189,7 @@
 | [0046-permutations](https://github.com/maruthi1487/Leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/maruthi1487/Leetcode/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/maruthi1487/Leetcode/tree/master/0078-subsets) |
+| [0257-binary-tree-paths](https://github.com/maruthi1487/Leetcode/tree/master/0257-binary-tree-paths) |
 ## Matrix
 |  |
 | ------- |
@@ -244,4 +248,8 @@
 |  |
 | ------- |
 | [0241-different-ways-to-add-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
+## Depth-First Search
+|  |
+| ------- |
+| [0257-binary-tree-paths](https://github.com/maruthi1487/Leetcode/tree/master/0257-binary-tree-paths) |
 <!---LeetCode Topics End-->
