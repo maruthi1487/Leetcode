@@ -88,6 +88,7 @@
 | [0388-longest-absolute-file-path](https://github.com/maruthi1487/Leetcode/tree/master/0388-longest-absolute-file-path) |
 | [0394-decode-string](https://github.com/maruthi1487/Leetcode/tree/master/0394-decode-string) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/maruthi1487/Leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [1154-day-of-the-year](https://github.com/maruthi1487/Leetcode/tree/master/1154-day-of-the-year) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/maruthi1487/Leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1598-crawler-log-folder](https://github.com/maruthi1487/Leetcode/tree/master/1598-crawler-log-folder) |
 ## Trie
@@ -186,6 +187,7 @@
 | [0241-different-ways-to-add-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 | [0268-missing-number](https://github.com/maruthi1487/Leetcode/tree/master/0268-missing-number) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/maruthi1487/Leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [1154-day-of-the-year](https://github.com/maruthi1487/Leetcode/tree/master/1154-day-of-the-year) |
 ## Quicksort
 |  |
 | ------- |
