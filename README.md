@@ -49,6 +49,7 @@
 | [0012-integer-to-roman](https://github.com/maruthi1487/Leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/maruthi1487/Leetcode/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/maruthi1487/Leetcode/tree/master/0049-group-anagrams) |
+| [0205-isomorphic-strings](https://github.com/maruthi1487/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/maruthi1487/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/maruthi1487/Leetcode/tree/master/0268-missing-number) |
 | [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
@@ -72,6 +73,7 @@
 | [0168-excel-sheet-column-title](https://github.com/maruthi1487/Leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/maruthi1487/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0179-largest-number](https://github.com/maruthi1487/Leetcode/tree/master/0179-largest-number) |
+| [0205-isomorphic-strings](https://github.com/maruthi1487/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0318-maximum-product-of-word-lengths](https://github.com/maruthi1487/Leetcode/tree/master/0318-maximum-product-of-word-lengths) |
 | [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/maruthi1487/Leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
