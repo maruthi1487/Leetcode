@@ -16,6 +16,7 @@
 | [0046-permutations](https://github.com/maruthi1487/Leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/maruthi1487/Leetcode/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/maruthi1487/Leetcode/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/maruthi1487/Leetcode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/maruthi1487/Leetcode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/maruthi1487/Leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/maruthi1487/Leetcode/tree/master/0059-spiral-matrix-ii) |
@@ -47,6 +48,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/maruthi1487/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/maruthi1487/Leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/maruthi1487/Leetcode/tree/master/0013-roman-to-integer) |
+| [0049-group-anagrams](https://github.com/maruthi1487/Leetcode/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/maruthi1487/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/maruthi1487/Leetcode/tree/master/0268-missing-number) |
 | [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
@@ -62,6 +64,7 @@
 | [0014-longest-common-prefix](https://github.com/maruthi1487/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0022-generate-parentheses) |
+| [0049-group-anagrams](https://github.com/maruthi1487/Leetcode/tree/master/0049-group-anagrams) |
 | [0179-largest-number](https://github.com/maruthi1487/Leetcode/tree/master/0179-largest-number) |
 | [0318-maximum-product-of-word-lengths](https://github.com/maruthi1487/Leetcode/tree/master/0318-maximum-product-of-word-lengths) |
 | [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
@@ -128,6 +131,7 @@
 | ------- |
 | [0015-3sum](https://github.com/maruthi1487/Leetcode/tree/master/0015-3sum) |
 | [0047-permutations-ii](https://github.com/maruthi1487/Leetcode/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/maruthi1487/Leetcode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/maruthi1487/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/maruthi1487/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0179-largest-number](https://github.com/maruthi1487/Leetcode/tree/master/0179-largest-number) |
