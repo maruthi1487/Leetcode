@@ -67,6 +67,7 @@
 | [0049-group-anagrams](https://github.com/maruthi1487/Leetcode/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/maruthi1487/Leetcode/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/maruthi1487/Leetcode/tree/master/0072-edit-distance) |
+| [0125-valid-palindrome](https://github.com/maruthi1487/Leetcode/tree/master/0125-valid-palindrome) |
 | [0179-largest-number](https://github.com/maruthi1487/Leetcode/tree/master/0179-largest-number) |
 | [0318-maximum-product-of-word-lengths](https://github.com/maruthi1487/Leetcode/tree/master/0318-maximum-product-of-word-lengths) |
 | [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
@@ -87,6 +88,7 @@
 | [0075-sort-colors](https://github.com/maruthi1487/Leetcode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/maruthi1487/Leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/maruthi1487/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/maruthi1487/Leetcode/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/maruthi1487/Leetcode/tree/master/0283-move-zeroes) |
 ## Binary Search
 |  |
