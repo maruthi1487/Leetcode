@@ -37,6 +37,7 @@
 | [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
 | [0496-next-greater-element-i](https://github.com/maruthi1487/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/maruthi1487/Leetcode/tree/master/0503-next-greater-element-ii) |
+| [0706-design-hashmap](https://github.com/maruthi1487/Leetcode/tree/master/0706-design-hashmap) |
 ## Hash Table
 |  |
 | ------- |
@@ -45,6 +46,7 @@
 | [0268-missing-number](https://github.com/maruthi1487/Leetcode/tree/master/0268-missing-number) |
 | [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
 | [0496-next-greater-element-i](https://github.com/maruthi1487/Leetcode/tree/master/0496-next-greater-element-i) |
+| [0706-design-hashmap](https://github.com/maruthi1487/Leetcode/tree/master/0706-design-hashmap) |
 ## String
 |  |
 | ------- |
@@ -121,6 +123,7 @@
 |  |
 | ------- |
 | [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
+| [0706-design-hashmap](https://github.com/maruthi1487/Leetcode/tree/master/0706-design-hashmap) |
 ## Math
 |  |
 | ------- |
@@ -166,4 +169,12 @@
 | ------- |
 | [0496-next-greater-element-i](https://github.com/maruthi1487/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/maruthi1487/Leetcode/tree/master/0503-next-greater-element-ii) |
+## Linked List
+|  |
+| ------- |
+| [0706-design-hashmap](https://github.com/maruthi1487/Leetcode/tree/master/0706-design-hashmap) |
+## Design
+|  |
+| ------- |
+| [0706-design-hashmap](https://github.com/maruthi1487/Leetcode/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
