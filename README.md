@@ -38,6 +38,7 @@
 | [0496-next-greater-element-i](https://github.com/maruthi1487/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/maruthi1487/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0706-design-hashmap](https://github.com/maruthi1487/Leetcode/tree/master/0706-design-hashmap) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/maruthi1487/Leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1598-crawler-log-folder](https://github.com/maruthi1487/Leetcode/tree/master/1598-crawler-log-folder) |
 ## Hash Table
 |  |
@@ -51,6 +52,7 @@
 | [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
 | [0496-next-greater-element-i](https://github.com/maruthi1487/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0706-design-hashmap](https://github.com/maruthi1487/Leetcode/tree/master/0706-design-hashmap) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/maruthi1487/Leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 ## String
 |  |
 | ------- |
@@ -63,6 +65,7 @@
 | [0179-largest-number](https://github.com/maruthi1487/Leetcode/tree/master/0179-largest-number) |
 | [0318-maximum-product-of-word-lengths](https://github.com/maruthi1487/Leetcode/tree/master/0318-maximum-product-of-word-lengths) |
 | [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/maruthi1487/Leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1598-crawler-log-folder](https://github.com/maruthi1487/Leetcode/tree/master/1598-crawler-log-folder) |
 ## Trie
 |  |
@@ -202,4 +205,8 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/maruthi1487/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+## Counting
+|  |
+| ------- |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/maruthi1487/Leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 <!---LeetCode Topics End-->
