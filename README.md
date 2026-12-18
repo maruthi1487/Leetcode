@@ -21,6 +21,7 @@
 | [0059-spiral-matrix-ii](https://github.com/maruthi1487/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0066-plus-one](https://github.com/maruthi1487/Leetcode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/maruthi1487/Leetcode/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/maruthi1487/Leetcode/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/maruthi1487/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/maruthi1487/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/maruthi1487/Leetcode/tree/master/0118-pascals-triangle) |
@@ -90,6 +91,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/maruthi1487/Leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/maruthi1487/Leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/maruthi1487/Leetcode/tree/master/0137-single-number-ii) |
 | [0268-missing-number](https://github.com/maruthi1487/Leetcode/tree/master/0268-missing-number) |
@@ -125,6 +127,7 @@
 | ------- |
 | [0046-permutations](https://github.com/maruthi1487/Leetcode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/maruthi1487/Leetcode/tree/master/0047-permutations-ii) |
+| [0078-subsets](https://github.com/maruthi1487/Leetcode/tree/master/0078-subsets) |
 ## Matrix
 |  |
 | ------- |
