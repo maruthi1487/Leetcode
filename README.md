@@ -54,6 +54,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/maruthi1487/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/maruthi1487/Leetcode/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0022-generate-parentheses) |
 | [0179-largest-number](https://github.com/maruthi1487/Leetcode/tree/master/0179-largest-number) |
 | [0318-maximum-product-of-word-lengths](https://github.com/maruthi1487/Leetcode/tree/master/0318-maximum-product-of-word-lengths) |
@@ -169,6 +170,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0020-valid-parentheses) |
 | [0496-next-greater-element-i](https://github.com/maruthi1487/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/maruthi1487/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [1598-crawler-log-folder](https://github.com/maruthi1487/Leetcode/tree/master/1598-crawler-log-folder) |
@@ -188,6 +190,7 @@
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0022-generate-parentheses) |
 ## Sliding Window
 |  |
