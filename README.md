@@ -13,6 +13,7 @@
 | [0031-next-permutation](https://github.com/maruthi1487/Leetcode/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/maruthi1487/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/maruthi1487/Leetcode/tree/master/0035-search-insert-position) |
+| [0046-permutations](https://github.com/maruthi1487/Leetcode/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/maruthi1487/Leetcode/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/maruthi1487/Leetcode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/maruthi1487/Leetcode/tree/master/0075-sort-colors) |
@@ -113,4 +114,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/maruthi1487/Leetcode/tree/master/0075-sort-colors) |
+## Backtracking
+|  |
+| ------- |
+| [0046-permutations](https://github.com/maruthi1487/Leetcode/tree/master/0046-permutations) |
 <!---LeetCode Topics End-->
