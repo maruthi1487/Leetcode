@@ -45,6 +45,7 @@
 | [0001-two-sum](https://github.com/maruthi1487/Leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/maruthi1487/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/maruthi1487/Leetcode/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/maruthi1487/Leetcode/tree/master/0013-roman-to-integer) |
 | [0217-contains-duplicate](https://github.com/maruthi1487/Leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/maruthi1487/Leetcode/tree/master/0268-missing-number) |
 | [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
@@ -55,6 +56,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/maruthi1487/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/maruthi1487/Leetcode/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/maruthi1487/Leetcode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/maruthi1487/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0022-generate-parentheses) |
@@ -137,6 +139,7 @@
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/maruthi1487/Leetcode/tree/master/0012-integer-to-roman) |
+| [0013-roman-to-integer](https://github.com/maruthi1487/Leetcode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/maruthi1487/Leetcode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/maruthi1487/Leetcode/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/maruthi1487/Leetcode/tree/master/0268-missing-number) |
