@@ -68,6 +68,7 @@
 | [0020-valid-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/maruthi1487/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0032-longest-valid-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/maruthi1487/Leetcode/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/maruthi1487/Leetcode/tree/master/0067-add-binary) |
 | [0072-edit-distance](https://github.com/maruthi1487/Leetcode/tree/master/0072-edit-distance) |
@@ -144,6 +145,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/maruthi1487/Leetcode/tree/master/0053-maximum-subarray) |
 | [0072-edit-distance](https://github.com/maruthi1487/Leetcode/tree/master/0072-edit-distance) |
 | [0118-pascals-triangle](https://github.com/maruthi1487/Leetcode/tree/master/0118-pascals-triangle) |
@@ -227,6 +229,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0020-valid-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0316-remove-duplicate-letters](https://github.com/maruthi1487/Leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0388-longest-absolute-file-path](https://github.com/maruthi1487/Leetcode/tree/master/0388-longest-absolute-file-path) |
 | [0394-decode-string](https://github.com/maruthi1487/Leetcode/tree/master/0394-decode-string) |
@@ -252,6 +255,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0022-generate-parentheses) |
+| [0032-longest-valid-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0241-different-ways-to-add-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
 ## Sliding Window
 |  |
