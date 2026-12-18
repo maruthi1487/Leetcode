@@ -65,6 +65,7 @@
 | [0020-valid-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0022-generate-parentheses) |
 | [0049-group-anagrams](https://github.com/maruthi1487/Leetcode/tree/master/0049-group-anagrams) |
+| [0067-add-binary](https://github.com/maruthi1487/Leetcode/tree/master/0067-add-binary) |
 | [0179-largest-number](https://github.com/maruthi1487/Leetcode/tree/master/0179-largest-number) |
 | [0318-maximum-product-of-word-lengths](https://github.com/maruthi1487/Leetcode/tree/master/0318-maximum-product-of-word-lengths) |
 | [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
@@ -121,6 +122,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/maruthi1487/Leetcode/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/maruthi1487/Leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/maruthi1487/Leetcode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/maruthi1487/Leetcode/tree/master/0137-single-number-ii) |
@@ -149,6 +151,7 @@
 | [0013-roman-to-integer](https://github.com/maruthi1487/Leetcode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/maruthi1487/Leetcode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/maruthi1487/Leetcode/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/maruthi1487/Leetcode/tree/master/0067-add-binary) |
 | [0268-missing-number](https://github.com/maruthi1487/Leetcode/tree/master/0268-missing-number) |
 ## Quicksort
 |  |
@@ -176,6 +179,7 @@
 | ------- |
 | [0054-spiral-matrix](https://github.com/maruthi1487/Leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/maruthi1487/Leetcode/tree/master/0059-spiral-matrix-ii) |
+| [0067-add-binary](https://github.com/maruthi1487/Leetcode/tree/master/0067-add-binary) |
 ## Greedy
 |  |
 | ------- |
