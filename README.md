@@ -196,6 +196,7 @@
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/maruthi1487/Leetcode/tree/master/0002-add-two-numbers) |
 | [0012-integer-to-roman](https://github.com/maruthi1487/Leetcode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/maruthi1487/Leetcode/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/maruthi1487/Leetcode/tree/master/0048-rotate-image) |
@@ -276,6 +277,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/maruthi1487/Leetcode/tree/master/0002-add-two-numbers) |
 | [0143-reorder-list](https://github.com/maruthi1487/Leetcode/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/maruthi1487/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/maruthi1487/Leetcode/tree/master/0445-add-two-numbers-ii) |
@@ -305,6 +307,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/maruthi1487/Leetcode/tree/master/0002-add-two-numbers) |
 | [0143-reorder-list](https://github.com/maruthi1487/Leetcode/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/maruthi1487/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0241-different-ways-to-add-parentheses](https://github.com/maruthi1487/Leetcode/tree/master/0241-different-ways-to-add-parentheses) |
