@@ -136,6 +136,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/maruthi1487/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/maruthi1487/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0145-binary-tree-postorder-traversal](https://github.com/maruthi1487/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0257-binary-tree-paths](https://github.com/maruthi1487/Leetcode/tree/master/0257-binary-tree-paths) |
 ## Binary Search Tree
 |  |
@@ -146,6 +147,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/maruthi1487/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/maruthi1487/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0145-binary-tree-postorder-traversal](https://github.com/maruthi1487/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0257-binary-tree-paths](https://github.com/maruthi1487/Leetcode/tree/master/0257-binary-tree-paths) |
 ## Dynamic Programming
 |  |
@@ -240,6 +242,7 @@
 | [0042-trapping-rain-water](https://github.com/maruthi1487/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/maruthi1487/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/maruthi1487/Leetcode/tree/master/0143-reorder-list) |
+| [0145-binary-tree-postorder-traversal](https://github.com/maruthi1487/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0316-remove-duplicate-letters](https://github.com/maruthi1487/Leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0388-longest-absolute-file-path](https://github.com/maruthi1487/Leetcode/tree/master/0388-longest-absolute-file-path) |
 | [0394-decode-string](https://github.com/maruthi1487/Leetcode/tree/master/0394-decode-string) |
@@ -291,6 +294,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/maruthi1487/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/maruthi1487/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0257-binary-tree-paths](https://github.com/maruthi1487/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0388-longest-absolute-file-path](https://github.com/maruthi1487/Leetcode/tree/master/0388-longest-absolute-file-path) |
 ## String Matching
