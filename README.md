@@ -36,6 +36,7 @@
 | [0268-missing-number](https://github.com/maruthi1487/Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/maruthi1487/Leetcode/tree/master/0283-move-zeroes) |
 | [0318-maximum-product-of-word-lengths](https://github.com/maruthi1487/Leetcode/tree/master/0318-maximum-product-of-word-lengths) |
+| [0321-create-maximum-number](https://github.com/maruthi1487/Leetcode/tree/master/0321-create-maximum-number) |
 | [0336-palindrome-pairs](https://github.com/maruthi1487/Leetcode/tree/master/0336-palindrome-pairs) |
 | [0496-next-greater-element-i](https://github.com/maruthi1487/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/maruthi1487/Leetcode/tree/master/0503-next-greater-element-ii) |
@@ -117,6 +118,7 @@
 | [0151-reverse-words-in-a-string](https://github.com/maruthi1487/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0234-palindrome-linked-list](https://github.com/maruthi1487/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/maruthi1487/Leetcode/tree/master/0283-move-zeroes) |
+| [0321-create-maximum-number](https://github.com/maruthi1487/Leetcode/tree/master/0321-create-maximum-number) |
 | [0344-reverse-string](https://github.com/maruthi1487/Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/maruthi1487/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 ## Binary Search
@@ -235,6 +237,7 @@
 | ------- |
 | [0179-largest-number](https://github.com/maruthi1487/Leetcode/tree/master/0179-largest-number) |
 | [0316-remove-duplicate-letters](https://github.com/maruthi1487/Leetcode/tree/master/0316-remove-duplicate-letters) |
+| [0321-create-maximum-number](https://github.com/maruthi1487/Leetcode/tree/master/0321-create-maximum-number) |
 ## Stack
 |  |
 | ------- |
@@ -249,6 +252,7 @@
 | [0232-implement-queue-using-stacks](https://github.com/maruthi1487/Leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/maruthi1487/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/maruthi1487/Leetcode/tree/master/0316-remove-duplicate-letters) |
+| [0321-create-maximum-number](https://github.com/maruthi1487/Leetcode/tree/master/0321-create-maximum-number) |
 | [0388-longest-absolute-file-path](https://github.com/maruthi1487/Leetcode/tree/master/0388-longest-absolute-file-path) |
 | [0394-decode-string](https://github.com/maruthi1487/Leetcode/tree/master/0394-decode-string) |
 | [0496-next-greater-element-i](https://github.com/maruthi1487/Leetcode/tree/master/0496-next-greater-element-i) |
@@ -259,6 +263,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/maruthi1487/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0316-remove-duplicate-letters](https://github.com/maruthi1487/Leetcode/tree/master/0316-remove-duplicate-letters) |
+| [0321-create-maximum-number](https://github.com/maruthi1487/Leetcode/tree/master/0321-create-maximum-number) |
 | [0496-next-greater-element-i](https://github.com/maruthi1487/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/maruthi1487/Leetcode/tree/master/0503-next-greater-element-ii) |
 ## Linked List
