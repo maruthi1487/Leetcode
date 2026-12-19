@@ -130,6 +130,7 @@
 | [0321-create-maximum-number](https://github.com/maruthi1487/Leetcode/tree/master/0321-create-maximum-number) |
 | [0344-reverse-string](https://github.com/maruthi1487/Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/maruthi1487/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0876-middle-of-the-linked-list](https://github.com/maruthi1487/Leetcode/tree/master/0876-middle-of-the-linked-list) |
 ## Binary Search
 |  |
 | ------- |
@@ -308,6 +309,7 @@
 | [0445-add-two-numbers-ii](https://github.com/maruthi1487/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0706-design-hashmap](https://github.com/maruthi1487/Leetcode/tree/master/0706-design-hashmap) |
 | [0725-split-linked-list-in-parts](https://github.com/maruthi1487/Leetcode/tree/master/0725-split-linked-list-in-parts) |
+| [0876-middle-of-the-linked-list](https://github.com/maruthi1487/Leetcode/tree/master/0876-middle-of-the-linked-list) |
 ## Design
 |  |
 | ------- |
