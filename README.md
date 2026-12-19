@@ -139,6 +139,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/maruthi1487/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/maruthi1487/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/maruthi1487/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/maruthi1487/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0257-binary-tree-paths](https://github.com/maruthi1487/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/maruthi1487/Leetcode/tree/master/0589-n-ary-tree-preorder-traversal) |
@@ -151,6 +152,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/maruthi1487/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/maruthi1487/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/maruthi1487/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/maruthi1487/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0257-binary-tree-paths](https://github.com/maruthi1487/Leetcode/tree/master/0257-binary-tree-paths) |
 ## Dynamic Programming
@@ -248,6 +250,7 @@
 | [0042-trapping-rain-water](https://github.com/maruthi1487/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/maruthi1487/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0143-reorder-list](https://github.com/maruthi1487/Leetcode/tree/master/0143-reorder-list) |
+| [0144-binary-tree-preorder-traversal](https://github.com/maruthi1487/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/maruthi1487/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/maruthi1487/Leetcode/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/maruthi1487/Leetcode/tree/master/0225-implement-stack-using-queues) |
@@ -314,6 +317,7 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/maruthi1487/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0144-binary-tree-preorder-traversal](https://github.com/maruthi1487/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/maruthi1487/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0257-binary-tree-paths](https://github.com/maruthi1487/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0388-longest-absolute-file-path](https://github.com/maruthi1487/Leetcode/tree/master/0388-longest-absolute-file-path) |
