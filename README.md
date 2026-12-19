@@ -307,6 +307,7 @@
 | [0328-odd-even-linked-list](https://github.com/maruthi1487/Leetcode/tree/master/0328-odd-even-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/maruthi1487/Leetcode/tree/master/0445-add-two-numbers-ii) |
 | [0706-design-hashmap](https://github.com/maruthi1487/Leetcode/tree/master/0706-design-hashmap) |
+| [0725-split-linked-list-in-parts](https://github.com/maruthi1487/Leetcode/tree/master/0725-split-linked-list-in-parts) |
 ## Design
 |  |
 | ------- |
